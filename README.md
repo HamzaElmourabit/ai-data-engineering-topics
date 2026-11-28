@@ -14,10 +14,13 @@ Concepts for building dependable data platforms and pipelines.
 - **Data Lake, Data Warehouse, and Lakehouse** — storage and analytics architectures.
 - **Data Quality** — completeness, validity, consistency, freshness, and practical checks.
 - **[Data Swamp](./topics/data-swamp/README.md)** — how unmanaged data accumulation can make a data lake difficult to discover, trust, and use.
-- **Data Governance and Data Stewardship** — ownership, definitions, metadata, and quality responsibilities.
+- **[Data Stewardship](./topics/data-steward/README.md)** — the Data Steward role, key responsibilities, and the distinction between Data Owners, Stewards, and Custodians.
+- **Data Governance** — ownership, policies, definitions, metadata, and quality responsibilities.
 - **Apache Iceberg** — table formats, snapshots, schema evolution, time travel, and partitioning.
 
-**Available guide:** [Data Swamp — practical guide, lifecycle diagram, and health checklist](./topics/data-swamp/README.md).
+**Available guides:**
+- [Data Swamp — practical guide, lifecycle diagram, and health checklist](./topics/data-swamp/README.md).
+- [Data Stewardship — roles, responsibilities, and practical checklist](./topics/data-steward/README.md).
 
 ### 2. Data Science & Machine Learning
 
@@ -52,6 +55,7 @@ Start with the guide: **[AIOps — concepts, architecture, examples, and good pr
 
 ## Featured resources
 
+- [Data Stewardship guide](./topics/data-steward/README.md) — role distinctions, responsibilities, lifecycle, example, and checklist.
 - [Data Swamp guide](./topics/data-swamp/README.md) — causes, consequences, prevention practices, and a data lake health checklist.
 - [Train–Serving Mismatch guide](./topics/train-serving-mismatch/README.md) — concepts, validation checklist, and diagrams.
 - [AIOps guide](./topics/aiops/README.md) — an introduction to AI-driven IT operations.
@@ -73,6 +77,8 @@ The SVG diagrams in `assets/` are original explanatory illustrations used by the
 │   └── validation-layers.svg
 └── topics/
     ├── aiops/
+    │   └── README.md
+    ├── data-steward/
     │   └── README.md
     ├── data-swamp/
     │   └── README.md
