@@ -1,6 +1,6 @@
 # Data & AI Engineering Topics
 
-**A growing collection of practical notes, visual explanations, and project-oriented resources covering Data Engineering, Data Science, Machine Learning, MLOps, and AIOps.**
+**A growing collection of practical notes, visual explanations, and project-oriented resources covering Data Engineering, Data Science, Machine Learning, MLOps, AIOps, and AI agent engineering.**
 
 The goal is to connect the full lifecycle: building reliable data pipelines, preparing useful features, developing machine-learning models, and operating AI-enabled systems responsibly.
 
@@ -53,12 +53,21 @@ Applying AI, machine learning, and analytics to operational data to support moni
 
 Start with the guide: **[AIOps — concepts, architecture, examples, and good practices](./topics/aiops/README.md)**.
 
+### 5. AI Agents & Tool Connectivity
+
+Concepts for connecting AI applications and agents to external tools, APIs, and services.
+
+- **[MCP vs UTCP](./topics/mcp-vs-utcp/README.md)** — compares the Model Context Protocol and Universal Tool Calling Protocol, including their architectures, tool discovery models, interoperability, and security considerations.
+
+Start with the guide: **[MCP vs UTCP — connecting AI agents to external tools](./topics/mcp-vs-utcp/README.md)**.
+
 ## Featured resources
 
 - [Data Stewardship guide](./topics/data-steward/README.md) — role distinctions, responsibilities, lifecycle, example, and checklist.
 - [Data Swamp guide](./topics/data-swamp/README.md) — causes, consequences, prevention practices, and a data lake health checklist.
 - [Train–Serving Mismatch guide](./topics/train-serving-mismatch/README.md) — concepts, validation checklist, and diagrams.
 - [AIOps guide](./topics/aiops/README.md) — an introduction to AI-driven IT operations.
+- [MCP vs UTCP guide](./topics/mcp-vs-utcp/README.md) — architecture and tool-connectivity comparison for AI agents.
 
 The SVG diagrams in `assets/` are original explanatory illustrations used by the topic guides.
 
@@ -81,6 +90,8 @@ The SVG diagrams in `assets/` are original explanatory illustrations used by the
     ├── data-steward/
     │   └── README.md
     ├── data-swamp/
+    │   └── README.md
+    ├── mcp-vs-utcp/
     │   └── README.md
     └── train-serving-mismatch/
         └── README.md
