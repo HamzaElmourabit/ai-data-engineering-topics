@@ -22,6 +22,8 @@ Concepts for building dependable data platforms and pipelines.
 - [Data Swamp — practical guide, lifecycle diagram, and health checklist](./topics/data-swamp/README.md).
 - [Data Stewardship — roles, responsibilities, and practical checklist](./topics/data-steward/README.md).
 
+- **[Data Mesh](./topics/data-mesh/README.md)** — a decentralized, domain-oriented approach built around data as a product, a self-serve platform, and federated computational governance.
+
 ### 2. Data Science & Machine Learning
 
 Core ideas behind preparing data and evaluating models.
@@ -68,6 +70,7 @@ Start with the guide: **[MCP vs UTCP — connecting AI agents to external tools]
 - [Train–Serving Mismatch guide](./topics/train-serving-mismatch/README.md) — concepts, validation checklist, and diagrams.
 - [AIOps guide](./topics/aiops/README.md) — an introduction to AI-driven IT operations.
 - [MCP vs UTCP guide](./topics/mcp-vs-utcp/README.md) — architecture and tool-connectivity comparison for AI agents.
+- [Data Mesh guide](./topics/data-mesh/README.md) — principles, logical architecture, benefits, trade-offs, and an adoption checklist.
 
 The SVG diagrams in `assets/` are original explanatory illustrations used by the topic guides.
 
@@ -90,6 +93,8 @@ The SVG diagrams in `assets/` are original explanatory illustrations used by the
     ├── data-steward/
     │   └── README.md
     ├── data-swamp/
+    │   └── README.md
+    ├── data-mesh/
     │   └── README.md
     ├── mcp-vs-utcp/
     │   └── README.md
