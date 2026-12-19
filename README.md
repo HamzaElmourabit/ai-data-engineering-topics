@@ -118,10 +118,4 @@ Each topic should aim to include:
 
 This repository is an educational resource. Examples are illustrative and should be adapted to the requirements, data, and risks of each real-world system. A concept note is not a substitute for application-specific design, testing, or review.
 
-## Related project
-
-- [Train–Serving Mismatch repository](https://github.com/HamzaElmourabit/train-serving-mismatch) — the dedicated project page, if you want to explore the original standalone version.
-
----
-
 **Topics will be added incrementally.** The focus is on clear explanations, accurate distinctions, and practical engineering lessons rather than a large list of definitions.
