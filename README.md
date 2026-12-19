@@ -17,6 +17,7 @@ Concepts for building dependable data platforms and pipelines.
 - **[Data Stewardship](./topics/data-steward/README.md)** — the Data Steward role, key responsibilities, and the distinction between Data Owners, Stewards, and Custodians.
 - **Data Governance** — ownership, policies, definitions, metadata, and quality responsibilities.
 - **Apache Iceberg** — table formats, snapshots, schema evolution, time travel, and partitioning.
+- **[Data Contracts](./topics/data-contracts/README.md)** — explicit agreements between data producers and consumers covering schema, semantics, quality expectations, ownership, service expectations, and change management.
 
 **Available guides:**
 - [Data Swamp — practical guide, lifecycle diagram, and health checklist](./topics/data-swamp/README.md).
@@ -71,6 +72,7 @@ Start with the guide: **[MCP vs UTCP — connecting AI agents to external tools]
 - [AIOps guide](./topics/aiops/README.md) — an introduction to AI-driven IT operations.
 - [MCP vs UTCP guide](./topics/mcp-vs-utcp/README.md) — architecture and tool-connectivity comparison for AI agents.
 - [Data Mesh guide](./topics/data-mesh/README.md) — principles, logical architecture, benefits, trade-offs, and an adoption checklist.
+- [Data Contracts guide](./topics/data-contracts/README.md) — producer-consumer agreements, quality rules, ownership, compatibility, and practical adoption checklist.
 
 The SVG diagrams in `assets/` are original explanatory illustrations used by the topic guides.
 
